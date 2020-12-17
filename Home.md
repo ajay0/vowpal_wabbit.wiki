@@ -17,7 +17,7 @@ Assume <img src="https://latex.codecogs.com/svg.latex?c_\bold{x}(a_\bold{x})" ti
 
 <img src="https://latex.codecogs.com/svg.latex?\bold{w}\leftarrow\bold{w}-\eta\;\nabla_\bold{w}c_\bold{x}(p_\bold{x}(\bold{w}))" title="\bold{w}\leftarrow\bold{w}-\eta\;\nabla_\bold{w}c_\bold{x}(p_\bold{x}(\bold{w}))" />\
 <br/>
-Using the [1-point gradient estimator](https://arxiv.org/pdf/cs/0408007.pdf) and the chain rule, it can be rewritten as:
+Using the [1-point gradient estimator](https://arxiv.org/pdf/cs/0408007.pdf) and chain rule, it can be rewritten as:
 
 <img src="https://latex.codecogs.com/svg.latex?\bold{w}\leftarrow\bold{w}-\eta\;c_\bold{x}(p_\bold{x}(\bold{w})&plus;\delta.u)\;\frac{u}{\delta}\;\nabla_\bold{w}p_\bold{x}(\bold{w})" title="\bold{w}\leftarrow\bold{w}-\eta\;c_\bold{x}(p_\bold{x}(\bold{w})+\delta.u)\;\frac{u}{\delta}\;\nabla_\bold{w}p_\bold{x}(\bold{w})" />
 
@@ -25,9 +25,7 @@ where <img src="https://latex.codecogs.com/svg.latex?u" title="u" /> is a unifor
 
 Importantly, by using the fact that <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;p" title="\large p" /> is known, we remove the dependence of sample complexity on <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;dim(\bold{w})" title="\large dim(\bold{w})" />entirely.
 <br/><br/>
-<img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;p_\bold{x}(\bold{w})&plus;\delta.u" title="\large p_\bold{x}(\bold{w})+\delta.u" /> is the value loaded into the VW prediction to get back  in the label
-
-<img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;c_\bold{x}(p_\bold{x}(\bold{w})&plus;\delta.u)" title="\large c_\bold{x}(p_\bold{x}(\bold{w})+\delta.u)" />
+<img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;p_\bold{x}(\bold{w})&plus;\delta.u" title="\large p_\bold{x}(\bold{w})+\delta.u" /> is the value loaded into the VW prediction to get back <img src="https://latex.codecogs.com/png.latex?\inline&space;\large&space;\large&space;c_\bold{x}(p_\bold{x}(\bold{w})&plus;\delta.u)" title="\large \large c_\bold{x}(p_\bold{x}(\bold{w})+\delta.u)" /> in the label
 
 # Usage in VW
 
