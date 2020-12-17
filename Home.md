@@ -26,7 +26,7 @@ where <img src="https://latex.codecogs.com/svg.latex?u" /> is a uniform pmf over
 Importantly, by using the fact that <img src="https://latex.codecogs.com/svg.latex?p" /> is known, we remove the dependence of sample complexity on <img src="https://latex.codecogs.com/svg.latex?dim%28%5Cbold%7Bw%7D%29" />
  while suffering only <img src="https://latex.codecogs.com/svg.latex?%7C%7C%5Cbold%7Bw%7D%7C%7C_2" /> dependence; the gap can be huge especially when <img src="https://latex.codecogs.com/svg.latex?dim%28%5Cbold%7Bw%7D%29" /> is very large.
 <br/><br/>
-A small interval around <img src="https://latex.codecogs.com/svg.latex?p_%5Cbold%7Bx%7D%28%5Cbold%7Bw%7D%29&plus;%5Cdelta.u" />, one for each value of <img src="https://latex.codecogs.com/svg.latex?u" />, are loaded into the VW prediction to get back <img src="https://latex.codecogs.com/svg.latex?c_%5Cbold%7Bx%7D%28p_%5Cbold%7Bx%7D%28%5Cbold%7Bw%7D%29&plus;%5Cdelta.u%29" /> in the label
+A small interval around <img src="https://latex.codecogs.com/svg.latex?p_%5Cbold%7Bx%7D%28%5Cbold%7Bw%7D%29&plus;%5Cdelta.u" />, one for each value of <img src="https://latex.codecogs.com/svg.latex?u" />, are loaded into the VW prediction to get back <img src="https://latex.codecogs.com/svg.latex?c_%5Cbold%7Bx%7D%28p_%5Cbold%7Bx%7D%28%5Cbold%7Bw%7D%29&plus;%5Cdelta.u%29" /> in the label.
 
 # Usage in VW
 
