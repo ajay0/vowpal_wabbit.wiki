@@ -23,7 +23,7 @@ Using the [1-point gradient estimator](https://arxiv.org/pdf/cs/0408007.pdf) and
 
 where <img src="https://latex.codecogs.com/svg.latex?u" title="u" /> is a uniform pmf over <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;\{0,&space;1\}" title="\large \{0, 1\}" />, and <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;\nabla_\bold{w}p_\bold{x}(\bold{w})" title="\large \nabla_\bold{w}p_\bold{x}(\bold{w})" /> can be computed precisely since <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;p" title="\large p" /> is known.
 
-Importantly, by using the fact that <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;p" title="\large p" /> is known, we remove the dependence of sample complexity on <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;dim(\bold{w})" title="\large dim(\bold{w})" />entirely.
+Importantly, by using the fact that <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;p" title="\large p" /> is known, we remove the dependence of sample complexity on d while suffering only ||x|| dependence; the gap can be huge especially when d is very large.
 <br/><br/>
 <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;p_\bold{x}(\bold{w})&plus;\delta.u" title="\large p_\bold{x}(\bold{w})+\delta.u" /> is the value loaded into the VW prediction to get back <img src="https://latex.codecogs.com/png.latex?\inline&space;\large&space;\large&space;c_\bold{x}(p_\bold{x}(\bold{w})&plus;\delta.u)" title="\large \large c_\bold{x}(p_\bold{x}(\bold{w})+\delta.u)" /> in the label
 
