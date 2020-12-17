@@ -13,19 +13,21 @@ As mentioned earlier, the two variants of <img src="https://latex.codecogs.com/s
 
 (where <img src="https://latex.codecogs.com/svg.latex?\bold{w}&space;=&space;\{\bold{w_0},&space;b\}" title="\bold{w} = \{\bold{w_0}, b\}" />)
 <br/><br/>
-Assume <img src="https://latex.codecogs.com/svg.latex?c_\bold{x}(a_\bold{x})" title="c_\bold{x}(a_\bold{x})" /> is the cost function, it is minimized as
+Assume <img src="https://latex.codecogs.com/svg.latex?c_\bold{x}(a_\bold{x})" title="c_\bold{x}(a_\bold{x})" /> is the cost function, it is minimized as:
 
 <img src="https://latex.codecogs.com/svg.latex?\bold{w}\leftarrow\bold{w}-\eta\;\nabla_\bold{w}c_\bold{x}(p_\bold{x}(\bold{w}))" title="\bold{w}\leftarrow\bold{w}-\eta\;\nabla_\bold{w}c_\bold{x}(p_\bold{x}(\bold{w}))" />\
 <br/>
-Using the [1-point gradient estimator](https://arxiv.org/pdf/cs/0408007.pdf) and the chain rule, it can be rewritten as
+Using the [1-point gradient estimator](https://arxiv.org/pdf/cs/0408007.pdf) and the chain rule, it can be rewritten as:
 
 <img src="https://latex.codecogs.com/svg.latex?\bold{w}\leftarrow\bold{w}-\eta\;c_\bold{x}(p_\bold{x}(\bold{w})&plus;\delta.u)\;\frac{u}{\delta}\;\nabla_\bold{w}p_\bold{x}(\bold{w})" title="\bold{w}\leftarrow\bold{w}-\eta\;c_\bold{x}(p_\bold{x}(\bold{w})+\delta.u)\;\frac{u}{\delta}\;\nabla_\bold{w}p_\bold{x}(\bold{w})" />
 
 where <img src="https://latex.codecogs.com/svg.latex?u" title="u" /> is a uniform pmf over <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;\{0,&space;1\}" title="\large \{0, 1\}" />, and <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;\nabla_\bold{w}p_\bold{x}(\bold{w})" title="\large \nabla_\bold{w}p_\bold{x}(\bold{w})" /> can be computed precisely since <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;p" title="\large p" /> is known.
 
-Importantly, by using the fact that <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;p" title="\large p" /> is known, we remove the dependence of sample complexity on <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;dim(w)" title="\large dim(w)" /> entirely.
+Importantly, by using the fact that <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;p" title="\large p" /> is known, we remove the dependence of sample complexity on <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;dim(\bold{w})" title="\large dim(\bold{w})" />entirely.
 <br/><br/>
-<img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;p_\bold{x}(\bold{w})&plus;\delta.u" title="\large p_\bold{x}(\bold{w})+\delta.u" /> is the value loaded into the VW prediction to get back <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;c_\bold{x}(p_\bold{x}(\bold{w})&plus;\delta.u)" title="\large c_\bold{x}(p_\bold{x}(\bold{w})+\delta.u)" /> in the label
+<img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;p_\bold{x}(\bold{w})&plus;\delta.u" title="\large p_\bold{x}(\bold{w})+\delta.u" /> is the value loaded into the VW prediction to get back  in the label
+
+<img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;c_\bold{x}(p_\bold{x}(\bold{w})&plus;\delta.u)" title="\large c_\bold{x}(p_\bold{x}(\bold{w})+\delta.u)" />
 
 # Usage in VW
 
@@ -46,8 +48,8 @@ Single-line format similar to CATS
 ### Options
 
 - `--policy [arg]` - one of `constant`, `linear`. Defaults to `linear`
-- `-l [arg]` - learning rate $\eta$
-- `--radius [arg]` - the radius of exploration $\delta\$. Defaults to `0.1`
+- `-l [arg]` - learning rate <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;\eta" title="\large \eta" />
+- `--radius [arg]` - the radius of exploration <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;\delta" title="\large \delta" /> Defaults to `0.1`
 - `--l1 [arg]` - l_1 lambda (L1 regularization)
 - `--l2 [arg]` - l_2 lambda (L2 regularization)
 - `--no_bias_regularization` - don't regularize bias
