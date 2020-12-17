@@ -1,6 +1,6 @@
 # Overview
 CBZO is a contextual bandit-style algorithm meant for multi-dimensional, continuous action space. It can learn different policies based on Zeroth-Order Optimization -- continuous optimization techniques which make use of gradient estimators that only require
-values of the function to make an estimate. The variant of CBZO currently implemented in VW, works in the 1-dimensional action space setting and can learn either constant or linear policies. The algorithm has optimal bounded regret when the cost function is smooth and convex.
+values of the function to make an estimate. The variant of CBZO currently implemented in VW works in the 1-dimensional action space setting and can learn either constant or linear policies. The algorithm has optimal bounded regret when the cost function is smooth and convex.
 
 # Setting and the Algorithm
 Let the policy to be learnt by the algorithm, which maps contexts to actions be <img style="position: relative;top:50px" src="https://latex.codecogs.com/svg.latex?a_\bold{x}=p_\bold{x}(\bold{w})" title="a_\bold{x}=p_\bold{x}(\bold{w})" />
