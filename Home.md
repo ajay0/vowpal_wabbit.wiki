@@ -17,7 +17,7 @@ Assuming <img src="https://latex.codecogs.com/svg.latex?c_\bold{x}(a_\bold{x})" 
 
 <img src="https://latex.codecogs.com/svg.latex?\bold{w}\leftarrow\bold{w}-\eta\;\nabla_\bold{w}c_\bold{x}(p_\bold{x}(\bold{w}))" title="\bold{w}\leftarrow\bold{w}-\eta\;\nabla_\bold{w}c_\bold{x}(p_\bold{x}(\bold{w}))" />\
 <br/>
-Using the [1-point gradient estimator](https://arxiv.org/pdf/cs/0408007.pdf) and chain rule, it can be rewritten as:
+Using the [1-point gradient estimator](https://arxiv.org/pdf/cs/0408007.pdf) and chain rule, we arrive at:
 
 <img src="https://latex.codecogs.com/svg.latex?\bold{w}\leftarrow\bold{w}-\eta\;c_\bold{x}(p_\bold{x}(\bold{w})&plus;\delta.u)\;\frac{u}{\delta}\;\nabla_\bold{w}p_\bold{x}(\bold{w})" title="\bold{w}\leftarrow\bold{w}-\eta\;c_\bold{x}(p_\bold{x}(\bold{w})+\delta.u)\;\frac{u}{\delta}\;\nabla_\bold{w}p_\bold{x}(\bold{w})" />
 
