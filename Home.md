@@ -47,7 +47,7 @@ Single-line format similar to CATS
 
 - `--policy [arg]` - one of `constant`, `linear`. Defaults to `linear`
 - `-l [arg]` - learning rate <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;\eta" title="\large \eta" />
-- `--radius [arg]` - the radius of exploration <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;\delta" title="\large \delta" /> Defaults to `0.1`
+- `--radius [arg]` - the radius of exploration <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;\delta" title="\large \delta" />. Defaults to `0.1`
 - `--l1 [arg]` - l_1 lambda (L1 regularization)
 - `--l2 [arg]` - l_2 lambda (L2 regularization)
 - `--no_bias_regularization` - don't regularize bias
