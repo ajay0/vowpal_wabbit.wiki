@@ -25,7 +25,7 @@ where <img src="https://latex.codecogs.com/svg.latex?u" title="u" /> is a unifor
 
 Importantly, by using the fact that <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;p" title="\large p" /> is known, we remove the dependence of sample complexity on <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;dim(w)" title="\large dim(w)" /> entirely.
 <br/><br/>
-<img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;p_\bold{x}(\bold{w})&plus;\delta.u" title="\large p_\bold{x}(\bold{w})+\delta.u" /> is the value loaded into the VW prediction to get back <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;\large&space;c_\bold{x}(p_\bold{x}(\bold{w})&plus;\delta.u)" title="\large \large c_\bold{x}(p_\bold{x}(\bold{w})+\delta.u)" /> in the label
+<img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;p_\bold{x}(\bold{w})&plus;\delta.u" title="\large p_\bold{x}(\bold{w})+\delta.u" /> is the value loaded into the VW prediction to get back <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;c_\bold{x}(p_\bold{x}(\bold{w})&plus;\delta.u)" title="\large c_\bold{x}(p_\bold{x}(\bold{w})+\delta.u)" /> in the label
 
 # Usage in VW
 
