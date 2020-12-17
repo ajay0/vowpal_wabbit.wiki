@@ -13,7 +13,7 @@ As mentioned earlier, the two variants of <img src="https://latex.codecogs.com/s
 
 (where <img src="https://latex.codecogs.com/svg.latex?\bold{w}&space;=&space;\{\bold{w_0},&space;b\}" title="\bold{w} = \{\bold{w_0}, b\}" />)
 <br/><br/>
-Assuming <img src="https://latex.codecogs.com/svg.latex?c_\bold{x}(a_\bold{x})" title="c_\bold{x}(a_\bold{x})" /> to the cost function, it is minimized as:
+Assuming <img src="https://latex.codecogs.com/svg.latex?c_\bold{x}(a_\bold{x})" title="c_\bold{x}(a_\bold{x})" /> to be the cost function, it is minimized as:
 
 <img src="https://latex.codecogs.com/svg.latex?\bold{w}\leftarrow\bold{w}-\eta\;\nabla_\bold{w}c_\bold{x}(p_\bold{x}(\bold{w}))" title="\bold{w}\leftarrow\bold{w}-\eta\;\nabla_\bold{w}c_\bold{x}(p_\bold{x}(\bold{w}))" />\
 <br/>
