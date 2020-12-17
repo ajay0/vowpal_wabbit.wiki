@@ -5,7 +5,7 @@ values of the function to make an estimate. The variant of CBZO currently implem
 # Setting and the Algorithm
 Let the policy to be learnt by the algorithm, which maps contexts to actions be <img src="https://latex.codecogs.com/svg.latex?a_\bold{x}=p_\bold{x}(\bold{w})" title="a_\bold{x}=p_\bold{x}(\bold{w})" /> where <img src="https://latex.codecogs.com/svg.latex?\bold{x}" title="\bold{x}" /> is the context.
 
-As mentioned earlier, the two variants of <img src="https://latex.codecogs.com/svg.latex?p" title="p" /> currently implemented are
+As mentioned earlier, the two variants of <img src="https://latex.codecogs.com/svg.latex?p" title="p" /> currently implemented are:
 
 <img src="https://latex.codecogs.com/svg.latex?p_\bold{x}(\bold{w})=b" title="p_\bold{x}(\bold{w})=b" /> (constant policy)
 
