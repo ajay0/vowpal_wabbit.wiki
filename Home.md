@@ -3,7 +3,7 @@ CBZO is a contextual bandit-style algorithm meant for multi-dimensional, continu
 values of the function to make an estimate. The variant of CBZO currently implemented in VW, works in the 1-dimensional action space setting and can learn either constant or linear policies. The algorithm has optimal bounded regret when the cost function is smooth and convex.
 
 # Setting and the Algorithm
-Let the policy to be learnt by the algorithm, which maps contexts to actions be <img src="https://latex.codecogs.com/png.latex?a_\bold{x}=p_\bold{x}(\bold{w})" title="a_\bold{x}=p_\bold{x}(\bold{w})" />
+Let the policy to be learnt by the algorithm, which maps contexts to actions be <img style="position: relative;top:50px" src="https://latex.codecogs.com/svg.latex?a_\bold{x}=p_\bold{x}(\bold{w})" title="a_\bold{x}=p_\bold{x}(\bold{w})" />
 
 As mentioned earlier, the two variants of <img src="https://latex.codecogs.com/svg.latex?p" title="p" /> currently implemented are
 
@@ -23,7 +23,7 @@ Using the [1-point gradient estimator](https://arxiv.org/pdf/cs/0408007.pdf) and
 
 where <img src="https://latex.codecogs.com/svg.latex?u" title="u" /> is a uniform pmf over <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;\{0,&space;1\}" title="\large \{0, 1\}" />, and <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;\nabla_\bold{w}p_\bold{x}(\bold{w})" title="\large \nabla_\bold{w}p_\bold{x}(\bold{w})" /> can be computed precisely since <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;p" title="\large p" /> is known.
 
-Importantly, by using the fact that <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;p" title="\large p" /> is known, we remove the dependence of sample complexity on d while suffering only ||x|| dependence; the gap can be huge especially when d is very large.
+Importantly, by using the fact that <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;p" title="\large p" /> is known, we remove the dependence of sample complexity on <img src="https://latex.codecogs.com/svg.latex?dim(\bold{w})" title="dim(\bold{w})" /> while suffering only <img src="https://latex.codecogs.com/svg.latex?\left&space;\|&space;w&space;\right&space;\|" title="\left \| w \right \|" /> dependence; the gap can be huge especially when <img src="https://latex.codecogs.com/svg.latex?dim(\bold{w})" title="dim(\bold{w})" /> is very large.
 <br/><br/>
 <img src="https://latex.codecogs.com/svg.latex?\inline&space;\large&space;p_\bold{x}(\bold{w})&plus;\delta.u" title="\large p_\bold{x}(\bold{w})+\delta.u" /> is the value loaded into the VW prediction to get back <img src="https://latex.codecogs.com/png.latex?\inline&space;\large&space;\large&space;c_\bold{x}(p_\bold{x}(\bold{w})&plus;\delta.u)" title="\large \large c_\bold{x}(p_\bold{x}(\bold{w})+\delta.u)" /> in the label
 
