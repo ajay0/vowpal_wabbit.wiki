@@ -59,7 +59,7 @@ Single-line format similar to CATS
 vw -d [data_file] --cbzo --policy linear -l 0.01 --radius 0.1
 ```
 
-However, the natural way to use `cbzo` is interactively and not by learning from a data file. In fact, producing a data file that can be useful in learning is not natural because the action to be used in a label is dependent on what prediction was made earlier on the unlabelled example.
+However, the natural way to use `cbzo` is interactively and not by learning from a data file. In fact, producing a data file that can be useful in learning is not natural because the action to be used in a label is dependent on what prediction was made earlier on the unlabelled example (which had the same context).
 
 Given below is an example to use `cbzo` interactively using VW's Python API.
 
