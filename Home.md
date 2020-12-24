@@ -141,7 +141,7 @@ if __name__ == '__main__':
     main()
 ```
 
-The progress of cost is seen in the figure saved:
+Progress of the algorithm is seen in the figure saved:
 ![image](https://user-images.githubusercontent.com/22286423/103109101-fd004e00-466c-11eb-90d2-1ed6793fdb15.png)
 
 By passing the `--audit` option, it can be confirmed that the weights learnt by `cbzo` are close to the optimal/target ones used by the synthetic environment.
