@@ -68,7 +68,6 @@ from vowpalwabbit import pyvw
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-plt.rcParams.update({'font.size': 14})
 
 def main():
     vw = pyvw.vw('--cbzo --policy linear -l 0.01 --radius 0.1 --quiet')
@@ -135,7 +134,6 @@ def plot(costs_progress):
     ax.set_xlabel('Iterations')
     ax.set_ylabel('Cost (rolling mean)')
     ax.grid()
-    plt.tight_layout()
     plt.savefig('progress.png')
 
 if __name__ == '__main__':
