@@ -141,5 +141,7 @@ if __name__ == '__main__':
     main()
 ```
 
+The figure saved by the code snippet is:
 ![image](https://user-images.githubusercontent.com/22286423/103109101-fd004e00-466c-11eb-90d2-1ed6793fdb15.png)
 
+By passing the `--audit` option, it can be confirmed that the weights learnt by `cbzo` are close to the optimal/target ones used in the synthetic environment.
