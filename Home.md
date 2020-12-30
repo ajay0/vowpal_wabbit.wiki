@@ -97,6 +97,7 @@ def main():
 
         costs_progress.append(cost)
 
+    vw.finish()
     plot(costs_progress)
 
 """
